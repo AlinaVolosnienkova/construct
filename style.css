@@ -1,0 +1,106 @@
+body {
+  color: #000;
+  max-width: 1440px;
+  margin: auto;
+  padding-inline: 120px;
+  padding-bottom: 90px;
+}
+
+div,
+h2,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding-block: 13px;
+  height: 54px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+header::after {
+  content: url(triangle.svg);
+  position: absolute;
+  align-content: end;
+  right: 29.5px;
+  top: 14px;
+}
+
+li {
+  list-style: none;
+}
+
+.left-content {
+  display: flex;
+  align-items: center;
+
+  nav {
+    padding-left: 50px;
+  }
+}
+
+ul {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.lang {
+  font-family: "Tournay", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #fff;
+  /* заповнення */
+  -webkit-text-stroke: 1px #000;
+  letter-spacing: 0.04em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  font-family: "Staatliches", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: 0.03em;
+  color: #000;
+}
+
+section {
+  margin-top: 70px;
+}
+
+h2 {
+  font-family: "Francois One", sans-serif;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 133%;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+sup {
+  font-family: "Farro", sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  position: relative;
+  top: -7px;
+}
+
+p {
+  font-family: "PT Sans", sans-serif;
+  font-size: 28px;
+  line-height: 171%;
+  padding-top: 40px;
+}
+
+.fon-gray {
+  background-color: #DADADA;
+}
